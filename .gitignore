@@ -30,7 +30,7 @@ venv/
 Thumbs.db
 
 # 忽略前端编译产物
-PersonalChief/app/static/
+PersonalChief(demo)/app/static/
 
 # ==== 本地学习资料（仅本地保留，不提交）====
 /Chapter_1_LangChain_J/
@@ -38,7 +38,7 @@ PersonalChief/app/static/
 /Chapter_3_RAG/
 /src/
 
-# 旧项目根配置文件（项目已迁入 PersonalChief/，仅本地保留）
+# 旧项目根配置文件（项目已迁入 PersonalChief(demo)/，仅本地保留）
 /pyproject.toml
 /uv.lock
 /docker-compose.yml
