@@ -1,7 +1,7 @@
 [project]
 name = "langchain_demo"
 version = "0.1.0"
-description = "Add your description here"
+description = "PersonalChief · 私厨：AI 私人厨师智能体"
 readme = "README.md"
 authors = [
     { name = "Akira", email = "552423801@qq.com" }
@@ -28,12 +28,10 @@ dependencies = [
     "python-dotenv>=1.2.4",
 ]
 
-[project.scripts]
-langchain = "my_chain:main"
-
-[build-system]
-requires = ["uv_build>=0.13.5,<0.14.0"]
-build-backend = "uv_build"
+# 这是一个应用（app/），不是可安装的库：关闭项目自身构建，
+# 否则 uv 会去找不存在的 src/langchain_demo 包而失败。
+[tool.uv]
+package = false
 
 [dependency-groups]
 dev = [

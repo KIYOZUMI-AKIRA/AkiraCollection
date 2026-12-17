@@ -1,22 +1,19 @@
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
+*$py.class
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
-# 虚拟环境
+# 虚拟环境与环境变量
 .venv/
 venv/
 .env
 
 # LangGraph 缓存
 .langgraph_api/
-
-# Python 缓存
-*.py[cod]
-*$py.class
 
 # Jupyter Notebook 检查点
 .ipynb_checkpoints/
@@ -25,22 +22,23 @@ venv/
 .idea/
 .vscode/
 
+# Node / 前端依赖
+node_modules/
+**/node_modules/
+
 # 操作系统文件
 .DS_Store
 Thumbs.db
 
 # 忽略前端编译产物
-PersonalChief(demo)/app/static/
+personal_chief_demo/app/static/
 
-# ==== 本地学习资料（仅本地保留，不提交）====
-/Chapter_1_LangChain_J/
-/Chapter_2_Langchain_S/
-/Chapter_3_RAG/
-/src/
-
-# 旧项目根配置文件（项目已迁入 PersonalChief(demo)/，仅本地保留）
+# 旧项目根配置文件（项目已迁入 personal_chief_demo/，仅本地保留）
 /pyproject.toml
 /uv.lock
 /docker-compose.yml
 /langgraph.json
 /.python-version
+
+# 外部拉取的第三方仓库，不纳入主仓库
+/Project/SmartLedger/

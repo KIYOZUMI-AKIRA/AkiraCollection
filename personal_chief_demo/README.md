@@ -170,4 +170,4 @@ curl -X POST http://127.0.0.1:8001/api/v1/chat/stream \
 - **数据库连接串硬编码**在 `app/agents/Personal_chief.py`（约第 31 行），默认值与 `docker-compose.yml` 一致；修改连接信息需同步改这两处。
 - **历史消息只返回文本**：图片消息在历史记录中以 `📷 [图片]` 占位展示，多模态内容的 URL 不会随历史返回，如有需要可扩展 `_extract_text`。
 - **CORS 全开**：`main.py` 中 `allow_origins=["*"]` 便于插件/前端联调，生产环境建议收紧为具体域名。
-- `pyproject.toml` 里 `[project.scripts] langchain = "my_chain:main"` 是模板残留（`my_chain` 模块不存在），可忽略或删除。
+- `pyproject.toml` 已设置 `[tool.uv] package = false`（本项目是应用而非可安装库），`uv sync` 只安装依赖，不再需要 `src/` 包骨架。
